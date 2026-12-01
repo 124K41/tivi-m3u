@@ -2,8 +2,8 @@
 
 Playlist TV dalam format M3U, diperbarui otomatis 1x sehari (pagi WIB).
 
-- `playlist.m3u` — hanya channel yang terbukti hidup saat dicek terakhir (874 channel, 29 Nov 2026). Ini link utama untuk player.
-- `gabungan.m3u` — semua channel unik sebelum cek hidup (2.299 channel).
+- `playlist.m3u` — hanya channel yang terbukti hidup saat dicek terakhir (1046 channel, 01 Des 2026). Ini link utama untuk player.
+- `gabungan.m3u` — semua channel unik sebelum cek hidup (2230 channel).
 
 Sumber: server + playlist publik GitHub (iptv-org: TV Indonesia, Bahasa Indonesia, Sports; dhanytv OTT Indonesia).
 
